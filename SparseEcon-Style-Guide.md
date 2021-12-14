@@ -1,0 +1,5 @@
+- Always use lower_case when possible
+- Always use underscore when possible
+- Always add a trailing space (after comma) for function inputs, function outputs, logical evaluations (if ...), ... 
+- Headers: We use %% THIS IS A SECTION for main headers and % This is a subsection for sub-headers 
+- Here is what we do for variable function inputs: 
